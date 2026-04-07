@@ -1,0 +1,20 @@
+{
+  "name": "bid-manager-rfp-skills",
+  "version": "1.0.0",
+  "description": "A collection of AI skills for RFP and bid management, covering the full lifecycle from opportunity qualification through submission quality assurance.",
+  "author": {
+    "name": "Robert"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "rfp",
+    "bid-management",
+    "procurement",
+    "tender",
+    "proposal",
+    "go-no-go",
+    "compliance",
+    "competitive-intelligence",
+    "win-themes"
+  ]
+}
